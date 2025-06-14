@@ -50,4 +50,19 @@
 * `axios`, `react-query`, `zustand`, `tainwind` 등 각종 의존성 설치
 * `queryClient.js`, `tailwind.config.js`, `postcss.config.js` 등 기본값 설정
 * 샘플앱 세탁
-* 디렉토리 구조 및 라우팅 설정
+* 디렉토리 구조 및 라우팅 설정 → 디렉토리 구조는 일단 아래처럼 했다.
+
+```
+public/
+├── fonts/        # 페이지에 사용할 폰트 파일 (프리텐다드 사용)
+├── index.html    # 최초 진입점, 기본 HTML 틀
+src/
+├── assets/       # 이미지, 아이콘 등 정적 자산
+├── components/   # 재사용 가능한 UI 컴포넌트
+├── constants/    # 상수 정의 (예: 라우트, 설정값)
+├── hooks/        # 커스텀 React 훅
+├── pages/        # 개별 페이지 컴포넌트
+├── stores/       # 상태 관리 관련 파일 (Zustand)
+├── utils/        # 유틸리티 함수
+└── styles/       # 전역 스타일 및 CSS 파일
+```
