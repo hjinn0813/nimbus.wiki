@@ -8,3 +8,4 @@
 | --- | --- |
 | 2025년 6월 1일 | [Step 01. 기획 및 초기 세팅](https://github.com/hjinn0813/nimbus/wiki/Step-01.-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85) |
 | 2025년 6월 1일 | [Step 02. 헤더와 푸터 제작](https://github.com/hjinn0813/nimbus/wiki/Step-02.-%ED%97%A4%EB%8D%94%EC%99%80-%ED%91%B8%ED%84%B0-%EC%A0%9C%EC%9E%91) |
+| 2025년 6월 14일 | [Step 03. 푸터 마무리, 파비콘, Not Found](https://github.com/hjinn0813/nimbus/wiki/Step-03.-%ED%91%B8%ED%84%B0-%EB%A7%88%EB%AC%B4%EB%A6%AC,-%ED%8C%8C%EB%B9%84%EC%BD%98,-Not-Found)|
