@@ -10,3 +10,4 @@
 | 2025년 6월 1일 | [Step 02. 헤더와 푸터 제작](https://github.com/hjinn0813/nimbus/wiki/Step-02.-%ED%97%A4%EB%8D%94%EC%99%80-%ED%91%B8%ED%84%B0-%EC%A0%9C%EC%9E%91)|
 | 2025년 6월 14일 | [Step 03. 푸터 마무리, 파비콘, Not Found](https://github.com/hjinn0813/nimbus/wiki/Step-03.-%ED%91%B8%ED%84%B0-%EB%A7%88%EB%AC%B4%EB%A6%AC,-%ED%8C%8C%EB%B9%84%EC%BD%98,-Not-Found)|
 | 2025년 7월 12일 | [Step 04. 메인 페이지, 검색창, 날씨 카드 제작](https://github.com/hjinn0813/nimbus/wiki/Step-04.-%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80,-%EA%B2%80%EC%83%89%EC%B0%BD,-%EB%82%A0%EC%94%A8-%EC%B9%B4%EB%93%9C-%EC%A0%9C%EC%9E%91)|
+| 2025년 7월 26일 | [Step 05. 디테일 페이지 기본 구조 제작](https://github.com/hjinn0813/nimbus/wiki/Step-05.-%EB%94%94%ED%85%8C%EC%9D%BC-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%EB%B3%B8-%EA%B5%AC%EC%A1%B0-%EC%A0%9C%EC%9E%91) |
