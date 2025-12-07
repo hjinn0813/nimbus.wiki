@@ -12,3 +12,4 @@
 | 2025년 07월 12일 | [Step 04. 메인 페이지, 검색창, 날씨 카드 제작](https://github.com/hjinn0813/nimbus/wiki/Step-04.-%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80,-%EA%B2%80%EC%83%89%EC%B0%BD,-%EB%82%A0%EC%94%A8-%EC%B9%B4%EB%93%9C-%EC%A0%9C%EC%9E%91)|
 | 2025년 07월 26일 | [Step 05. 디테일 페이지 기본 구조 제작](https://github.com/hjinn0813/nimbus/wiki/Step-05.-%EB%94%94%ED%85%8C%EC%9D%BC-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%EB%B3%B8-%EA%B5%AC%EC%A1%B0-%EC%A0%9C%EC%9E%91) |
 | 2025년 11월 23일 | [Step 06. 프로젝트 언어 변경 및 단기 예보 카드 제작](https://github.com/hjinn0813/nimbus/wiki/Step-06.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%96%B8%EC%96%B4-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%EB%8B%A8%EA%B8%B0-%EC%98%88%EB%B3%B4-%EC%B9%B4%EB%93%9C-%EC%A0%9C%EC%9E%91)|
+| 2025년 12월 07일 | [Step 07. 배포 및 마무리](https://github.com/hjinn0813/nimbus/wiki/Step-07.-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-%EB%A7%88%EB%AC%B4%EB%A6%AC)|
